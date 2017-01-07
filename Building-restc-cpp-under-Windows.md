@@ -1,11 +1,6 @@
-# restc-cpp Documentation
-
-# Building
-
-## Windows
 At the moment, I am only testing with 64 bit builds for Windows. If you <i>really</i> need 32 bit Windows builds, please open an issue. The compiler supported under Windows is Visual Studio 14, Update 3.
 
-### Dependencies
+# Dependencies
 For a full build with all the features enabled, you need to provide the following libraries, built for windows.
 - boost libraries
 - zlib
@@ -45,7 +40,7 @@ links with these libraries. And if you use other libraries in your project
 that also depends on zlib or openssl, you must make sure that these also
 use the same zlib and openssl.
 
-<b>Building boost 1.63 on Windows</b>
+## Building boost 1.63 on Windows
 
 Download [boost](https://sourceforge.net/projects/boost/files/boost/1.63.0/)  
 Extract the source code in C:\devel, so that the roor-dir for boost is C:\devel\boost_1_63_0
@@ -57,7 +52,7 @@ Open a VS2015 x64 Native Tools Command Prompt.
   b2 --stagedir=./stage/x64 address-model=64 --build-type=complete --toolset=msvc-14.0 --threading=multi --runtime-link=shared --variant=debug
   b2 --stagedir=./stage/x64 address-model=64 --build-type=complete --toolset=msvc-14.0 --threading=multi --runtime-link=shared --variant=release
 ```
-<b>Building restc-cpp and its tests</b>
+# Building restc-cpp and its tests
 
 Open cmake (I use the gui version under Windows), point it to the restc-cpp source code. Tell cmake to use a "dbuild" sub-directory to build the sources. (You can use any sub-directory name you like. However, the scripts I supply for testing, assumes 'dbuild'. Press 'Configure'. Choose 'Visual Studio 14 2015 Win64'. Press 'Finish'. Press 'Generate'.
 Press on "Open Project", give Visual Studio some time to load the project, and then build the solution. Now you can run the tests that does not require Docker containers.
