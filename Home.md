@@ -24,7 +24,7 @@
  - [x] Debian Stable (Jessie)
  - [ ] Debian Testing (latest update)
  - [x] Windows 10 / Visual Studio
- - [ ] OS/X
+ - [x] OS/X
  - [ ] Ubuntu LTS
  - [ ] Windows 10 / clang
  - [ ] Cent OS
