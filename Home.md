@@ -22,7 +22,7 @@
 - Portability
  - [x] Fedora 25
  - [x] Debian Stable (Jessie)
- - [ ] Debian Testing (latest update)
+ - [x] Debian Testing (latest update)
  - [x] Windows 10 / Visual Studio
  - [x] OS/X
  - [ ] Ubuntu LTS
