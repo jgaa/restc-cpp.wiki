@@ -1,4 +1,6 @@
-The library compiles and runs all tests under OS X. (Tested with boost 1.60).
+The library compiles and runs all tests under macOS Sierra (OS X). 
+
+Tested with boost 1.60.
 
 You may need to set the BOOT_ROOT cmake option to the root-path
 of your local boost build.
