@@ -25,7 +25,7 @@
  - [x] Debian Testing (latest update)
  - [x] Windows 10 / Visual Studio
  - [x] macOS
- - [ ] Ubuntu LTS
+ - [x] Ubuntu LTS
  - [ ] Windows 10 / clang
  - [ ] Cent OS
  - [ ] FreeBSD
