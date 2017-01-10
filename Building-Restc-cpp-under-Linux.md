@@ -15,8 +15,8 @@ make
 cd ../../../
 
 # Build the restc-cpp library with default options
-mkdir build
-cd build
+mkdir dbuild
+cd dbuild
 cmake ..
 make
 cd ..
@@ -27,4 +27,11 @@ cd ..
 
 # Run unit tests and functional tests
 ./tests/run-tests.sh
+```
+
+# Ubuntu LTS
+Follow the general linux instructions above.
+You can run the command below to install the development packages the library require
+```sh
+sudo apt-get install zlib1g-dev g++ cmake doxygen graphviz libboost-all-dev libssl-dev
 ```
