@@ -6,15 +6,14 @@
 - New features
  - [ ] Cache permanent redirects in a global repository LRU cache
  - [ ] Add Context.Sleep() to sleep inside the co-routine
- - [ ] Add RestClient constructor that use existing ioservice()/thread.
+ - [x] Add RestClient constructor that use existing ioservice()/thread.
     Needed if we want to use the library with existing asio based code.
- - [ ] Add RestClient() constructor for use by the calling (main) thread. (To avoid worker thread in simple cases).
+ - [x] Add RestClient() constructor for use by the calling (main) thread. (To avoid worker thread in simple cases).
 - Implement Chunked Requests (chained DataWriter interface)
- - [ ] General support In HTTP Requests module
- - [ ] Async from json Serialization
- - [ ] Async from producer callback
- - [ ] Async from producer loop
- - [ ] Implement asynchronous iterators for outgoing data and integrate with json generator.
+ - [x] General support In HTTP Requests module
+ - [x] Async from json Serialization
+ - [x] Async from producer callback
+ - [x] Async from producer loop
 - Improve security
  - [ ] Put memory constraints on strings and lists in the json deserialization
  - [ ] Add options to secure TLS connections (avoid weak encryption and verify server certs).
