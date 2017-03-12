@@ -57,5 +57,5 @@ Open a VS2015 x64 Native Tools Command Prompt.
 Open cmake (I use the gui version under Windows), point it to the restc-cpp source code. Tell cmake to use a "dbuild" sub-directory to build the sources. (You can use any sub-directory name you like. However, the scripts I supply for testing, assumes 'dbuild'. Press 'Configure'. Choose 'Visual Studio 14 2015 Win64'. Press 'Finish'. Press 'Generate'.
 Press on "Open Project", give Visual Studio some time to load the project, and then build the solution. Now you can run the tests that does not require Docker containers.
 
-If you figure out how to run Docker containers under windows, you can run ./create-and-run-containers.sh and then ./tests/run-tests.sh
+If you have Docker for Windows installed, you can run ./create-and-run-containers.sh and then ./tests/run-tests.sh
 (I run these scripts from the cygwin shell that the windows version of git opens.)
