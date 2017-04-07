@@ -1,4 +1,4 @@
-At the moment, I am only testing with 64 bit builds for Windows. If you <i>really</i> need 32 bit Windows builds, please open an issue. The compiler supported under Windows is Visual Studio 14, Update 3.
+At the moment, I am only testing with 64 bit builds for Windows. If you <i>really</i> need 32 bit Windows builds, please open an issue. The compilers supported under Windows is Visual Studio 2015, Update 3 and Visual Studio 2017.
 
 # Dependencies
 For a full build with all the features enabled, you need to provide the following libraries, built for windows.
