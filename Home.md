@@ -1,30 +1,14 @@
-
-# Tasks planned for Q1 2017
-- Performance analysis and optimizations for speed and memory footprint
-- Refactor
- - [ ] split the json serialization and HTTP client into independent sub-projects
+# Tasks planned for Q2 2017
+- Performance
+ - [ ] Performance analysis and optimizations for speed and memory footprint
+ - [ ] Make performance comparisons with similar REST libraries for Java, Python and Ruby
 - New features
  - [ ] Cache permanent redirects in a global repository LRU cache
- - [ ] Add Context.Sleep() to sleep inside the co-routine
- - [x] Add RestClient constructor that use existing ioservice()/thread.
-    Needed if we want to use the library with existing asio based code.
- - [x] Add RestClient() constructor for use by the calling (main) thread. (To avoid worker thread in simple cases).
-- Implement Chunked Requests (chained DataWriter interface)
- - [x] General support In HTTP Requests module
- - [x] Async from json Serialization
- - [x] Async from producer callback
- - [x] Async from producer loop
 - Improve security
- - [ ] Put memory constraints on strings and lists in the json deserialization
- - [ ] Add options to secure TLS connections (avoid weak encryption and verify server certs).
+ - [ ] Implement TLS using DataReader/Writer in stead of asio. That allows use of libressl, native crypto providers and full control over certificate chains and revocation checks. 
 - Implement Form Data encoding
+  - [ ] Multi-part file uploads (#6)
 - Portability
- - [x] Fedora 25
- - [x] Debian Stable (Jessie)
- - [x] Debian Testing (latest update)
- - [x] Windows 10 / Visual Studio
- - [x] macOS
- - [x] Ubuntu LTS
  - [ ] Windows 10 / clang
  - [ ] Cent OS
  - [ ] FreeBSD
@@ -32,13 +16,13 @@
 - Implement asynchronous iterators for received data and integrate with json parser.
  - [ ] Implement generic support for 'pages' of data, where we re-query for more data in the background
 
-# Tasks planned for Q2 2017
+# Tasks planned for Q3 2017
  - HTTP 2 support
 
 # Future maybe someday features
 - Json
  - std::set
- - True generic container support (any object that support forward iteration and insert/add)
+ - True generic C++ container support (any object that support forward iteration and insert/add)
 - Add data-type suitable for representing money (must be able to serialize deserialize like float/ BigDecimal)
 - Mime content in HTTP body
  - Mime multipart Requests
