@@ -24,15 +24,11 @@
  - HTTP 2 support
 
 # Future maybe someday features
-- Json
- - std::set
- - True generic C++ container support (any object that support forward iteration and insert/add)
-- Add data-type suitable for representing money (must be able to serialize deserialize like float/ BigDecimal)
-- Mime content in HTTP body
- - Mime multipart Requests
- - Mime multipart Responses
+- Json / std::set
+- Json / True generic C++ container support (any object that support forward iteration and insert/add)
+- Json / Add data-type suitable for representing money (must be able to serialize deserialize like float/ BigDecimal)
+- Mime multipart Requests and responses
 - Circuit Breaker (Fail fast for hosts that don't work)
 - Bulkheads (Use separate connection pools for different services)
 - Make performance comparisons with similar REST libraries for Java, Python and Ruby
-- Improved Proxy support
- - Socks 5
+- Socks 5
