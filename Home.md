@@ -1,14 +1,18 @@
 # Tasks planned for Q2 2017
-**Performance**
+## Performance
   - [ ] Performance analysis and optimizations for speed and memory footprint
   - [ ] Make performance comparisons with similar REST libraries for Java, Python and Ruby
-**New features**
+
+## New features
  - [ ] Cache permanent redirects in a global repository LRU cache
-**Improve security**
+
+## Improve security
  - [ ] Implement TLS using DataReader/Writer in stead of asio. That allows use of libressl, native crypto providers and full control over certificate chains and revocation checks. 
-**Implement Form Data encoding**
+
+## Implement Form Data encoding**
   - [ ] Multi-part file uploads (#6)
-**Portability**
+
+## Portability
  - [ ] Windows 10 / clang
  - [ ] Cent OS
  - [ ] FreeBSD
