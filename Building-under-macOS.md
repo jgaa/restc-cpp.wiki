@@ -23,5 +23,5 @@ cd ..
 ./create-and-run-containers.sh
 
 # Run unit tests and functional tests
-./tests/run-tests.sh
+. ./tests/run-tests.sh
 ```
