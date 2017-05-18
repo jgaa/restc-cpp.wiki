@@ -17,11 +17,4 @@ cd build
 cmake ..
 make
 cd ..
-
-# Create Docker containers for testing.
-# Uses localhost port 3000 - 3003 for mock services
-./create-and-run-containers.sh
-
-# Run unit tests and functional tests
-. ./tests/run-tests.sh
 ```
