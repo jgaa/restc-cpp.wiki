@@ -18,3 +18,15 @@ cmake ..
 make
 cd ..
 ```
+
+#example
+On one of my Mac's, I have boost compiled in hy home directory, but no openssl development libraries. To build the system, I will enter:
+```sh
+cd restc-cpp
+rm -rf dbuild
+mkdir dbuild
+cd dbuild
+cmake -DCMAKE_PREFIX_PATH=/Users/jgaa/src/boost_1_60_0/ -DRESTC_CPP_WITH_TLS=OFF  ..
+make -j4
+cd ..
+```
