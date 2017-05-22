@@ -21,7 +21,7 @@ cd ..
 
 # example
 
-On one of my Mac's, I have boost compiled in hy home directory, but no openssl development libraries. To build the system, I will enter:
+On one of my Mac's, I have boost compiled in my home directory, but no openssl development libraries. To build the system, I will enter:
 ```sh
 cd restc-cpp
 rm -rf dbuild
