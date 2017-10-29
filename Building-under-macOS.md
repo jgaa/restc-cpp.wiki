@@ -9,7 +9,6 @@ of your local boost build.
 # Check out the source code and prepare git sub-modules
 git clone https://github.com/jgaa/restc-cpp.git
 cd restc-cpp/
-git submodule update --init --recursive
 
 # Build the restc-cpp library with default options
 mkdir build
