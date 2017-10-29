@@ -25,11 +25,29 @@ use the same zlib and openssl.
 # Building restc-cpp and its tests
 
 I have provided example scripts to show how to build the project
-- build_externals_vc2015.bat
-- build_externals_vc2017.bat
 - build_vc2015.bat
 - build_vc2017.bat
 
-Please modify build_vc*.bat to specify where your local buils for zlib, openssl and boost are.
+Note that cmake and git commands must be available in the PATH, so they can be run from the command-line. 
+
+I have tested the .bat files by running them in the command environment for the 64 bit compilers (X64 Native Tools for ...) available from the Start Menu when Visual Studio is installed.
+
+Please modify build_vc*.bat to specify where your local builds for zlib, openssl and boost are.
 
 I have a [section](https://github.com/jgaa/doc) where I document how I build these libraries under Windows. 
+
+# Testing under Windows
+You can run the docker test containers locally or on another machine. If you run them remotely, you must set this environment variable to the IP number where they run: 
+```sh
+set RESTC_CPP_TEST_DOCKER_ADDRESS=10.0.2.2
+```
+Include the directory with the boost,zlib and openssl dll's (the example is from my development VM):
+```sh
+PATH=%PATH%;C:\devel\bin
+```
+To tun the tests:
+
+```sh
+cd build
+ctest -C Release
+```
