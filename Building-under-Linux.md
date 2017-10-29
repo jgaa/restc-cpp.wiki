@@ -1,20 +1,8 @@
 # Building under Linux
 ```sh
-# Check out the source code and prepare git sub-modules
+# Check out the source code
 git clone https://github.com/jgaa/restc-cpp.git
 cd restc-cpp/
-git submodule init
-git submodule update
-
-# Build the unittest library
-cd externals/unittest-cpp/
-mkdir build
-cd build
-cmake ..
-make
-cd ../../../
-
-# Build the restc-cpp library with default options
 mkdir dbuild
 cd dbuild
 cmake ..
