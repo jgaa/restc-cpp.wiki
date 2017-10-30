@@ -54,4 +54,4 @@ ctest -C Release
 
 ## Status October 30th, 2017
 - Visual Studio 2015: Unknown. Cmake is unable to find the 2015 C++ compiler on my Windows 10 Development machine (Both 2015 and 2017 is installed - cmake works with 2017). (Testing on a VM with just Visual Studop 2015 is pending)
-- Visual Studio 2917: Build is OK, all tests pass.
+- Visual Studio 2017: Build is OK, all tests pass.
