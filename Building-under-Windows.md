@@ -45,7 +45,7 @@ Include the directory with the boost,zlib and openssl dll's (the example is from
 ```sh
 PATH=%PATH%;C:\devel\bin
 ```
-To tun the tests:
+To run the tests:
 
 ```sh
 cd build
