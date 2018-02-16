@@ -6,7 +6,7 @@ I have fetched the dependencies with *brew*
  brew install openssl boost zlib
 ```
 
-My automated integration system use these commands to build the library and tun the tests (from the root of the cloned git repository):
+My automated integration system use these commands to build the library and run the tests (from the root of the cloned git repository):
 
 ```sh
 rm -rf build
