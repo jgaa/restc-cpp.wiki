@@ -1,32 +1,18 @@
-The library compiles and runs all tests under macOS Sierra (OS X). 
+The library compiles and runs all tests under macOS High Sierra (OS X). 
 
-Tested with boost 1.60.
-
-You may need to set the BOOT_ROOT cmake option to the root-path
-of your local boost build.
+I have fetched the dependencies with *brew*
 
 ```sh
-# Check out the source code and prepare git sub-modules
-git clone https://github.com/jgaa/restc-cpp.git
-cd restc-cpp/
-
-# Build the restc-cpp library with default options
-mkdir build
-cd build
-cmake ..
-make
-cd ..
+ brew install openssl boost zlib
 ```
 
-# example
+My automated integration system use these commands to build the library and tun the tests (from the root of the cloned git repository):
 
-On one of my Mac's, I have boost compiled in my home directory, but no openssl development libraries. To build the system, I will enter:
 ```sh
-cd restc-cpp
-rm -rf dbuild
-mkdir dbuild
-cd dbuild
-cmake -DCMAKE_PREFIX_PATH=/Users/jgaa/src/boost_1_60_0/ -DRESTC_CPP_WITH_TLS=OFF  ..
+rm -rf build
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl -DOPENSSL_LIBRARIES=/usr/local/opt/openssl/lib -DBOOST_LIBRARIES=/usr/local/opt/boost/lib -DBOOSTL_ROOT_DIR=/usr/local/opt/boost -DZLIB_INCLUDE_DIRS=/usr/local/opt/zlib/include/ -DZLIB_LIBRARIES=/usr/local/opt/zlib/lib/ .. 
 make -j4
-cd ..
+ctest
 ```
